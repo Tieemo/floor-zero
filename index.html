@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#171322">
-<title>第零层有限公司 · 明天见 · 资本喵与 wada</title>
+<title>第零层有限公司 · 明天见 · V5 无尽深渊</title>
 <link rel="icon" href="data:,">
   <script type="module" crossorigin src="./assets/index.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index.css">
@@ -29,7 +29,15 @@
   <div id="toast" role="status"></div>
   <div id="dialogue" role="dialog" aria-live="polite" hidden></div>
   <div id="tutorial" role="status" hidden></div>
-  <div id="sheet"><section><h2>第零层有限公司</h2>正在打开办公室…</section></div>
+  <div id="sheet"><div id="boot">
+    <small>FLOOR ZERO　/　明天见</small>
+    <h1>第零层有限公司</h1>
+    <i class="portrait native capy"></i>
+    <div class="track"><div role="progressbar" aria-label="加载游戏" aria-valuenow="0"></div></div>
+    <p aria-live="polite"><span>正在打开办公室…</span>　<b>0%</b></p>
+    <small id="hint">击败红龙后，电梯通往无尽深渊。</small>
+    <button id="retry" onclick="location.reload()">重新加载</button>
+  </div></div>
 </main>
 </body>
 </html>
